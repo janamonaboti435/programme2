@@ -1,0 +1,19 @@
+class Test:
+    def divide(self,a,b):
+        try:
+            res = a/b
+            print("res",res)
+        except zeroDivisonError:
+            print("cannt divide by zero")
+        except Exception as e:
+            print("error",e)
+        finally:
+            print("exce")
+
+def main():
+    obj = Test()
+    obj.divide(10,2)
+    obj.divide(10,0)
+
+if __name__=="__main__":
+    main()
